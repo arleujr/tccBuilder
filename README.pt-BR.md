@@ -6,7 +6,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 > **English documentation:** [README.md](README.md)
-> <video align="right" width="450" src="https://github.com/user-attachments/assets/c51d9923-573c-4856-be14-110f19a515c5" controls="controls" muted="muted"></video>
+> <video align="right" width="450" src="https://github.com/user-attachments/assets/09774d8b-0b6f-4444-963a-bd22eb0fb475" controls="controls" muted="muted"></video>
 
 O **tccBuilder** é uma aplicação web local desenvolvida de forma independente para automatizar e agilizar o preenchimento do arquivo editável de Trabalho de Conclusão de Curso disponibilizado pela disciplina FIT 499 do curso de Agronomia da Universidade Federal de Viçosa.
 
