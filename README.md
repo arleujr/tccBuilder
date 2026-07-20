@@ -7,6 +7,7 @@
 
 > **Portuguese documentation:** [README.pt-BR.md](README.pt-BR.md)
 <video align="right" width="450" src="https://github.com/user-attachments/assets/c51d9923-573c-4856-be14-110f19a515c5" controls="controls" muted="muted"></video>
+
 **tccBuilder** is a local web application independently developed to automate and streamline the completion of the editable Undergraduate Thesis template provided by the FIT 499 course in the Agronomy program at the Universidade Federal de Viçosa.
 
 After analyzing the standardized structure of the institutional document, I identified an opportunity to apply my software development knowledge to a real academic context. I created this tool with two main goals:
